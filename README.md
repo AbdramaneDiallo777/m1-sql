@@ -22,7 +22,7 @@ Ce dépôt contient le squelette SQL. Le script d'ingestion est dans le dépôt 
 
 
 
-\## Appliquer le squelette
+\## Appliquer le squelette 
 
 
 
